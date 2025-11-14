@@ -1,0 +1,5 @@
+meal,food_name,food_image,food_calories,predicted_cal_need,user_age,user_sex,user_weight_kg,user_height_m,user_BMI,user_smoking,user_alcohol
+Breakfast,Flan pastry,,443.6,1779.2999999999997,30,female,70.0,1.75,22.857142857142858,Non-smoker,None
+Lunch,Minced meat cutlet,,533.07,1779.2999999999997,30,female,70.0,1.75,22.857142857142858,Non-smoker,None
+Dinner,Paneer and pea samosa (Paneer matar ka samosa),,623.13,1779.2999999999997,30,female,70.0,1.75,22.857142857142858,Non-smoker,None
+Snack,Khakhra,,177.64,1779.2999999999997,30,female,70.0,1.75,22.857142857142858,Non-smoker,None
